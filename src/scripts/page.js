@@ -1,3 +1,6 @@
+import "../shared/stories.js"
+import "../shared/edges.js"
+
 const still = matchMedia("(prefers-reduced-motion: reduce)").matches
 
 // Pages play their animation when they come into view
@@ -10,10 +13,6 @@ let question = 0
 function ask() { pairs[question].classList.remove("on"); question = (question + 1) % pairs.length; pairs[question].classList.add("on") }
 const asking = still ? 0 : setInterval(() => { if (quiz.closest(".here")) ask() }, 2800)
 quiz.querySelectorAll("button").forEach(button => button.addEventListener("click", () => { clearInterval(asking); ask() }))
-
-// On phones the features are cards side by side, with a dot for each
-const cards = document.querySelector(".tiles"), dots = [...document.querySelectorAll(".dots i")]
-cards.addEventListener("scroll", () => { const now = Math.round(cards.scrollLeft / (cards.scrollWidth - cards.clientWidth) * (dots.length - 1)); dots.forEach((dot, index) => dot.classList.toggle("on", index === now)) }, { passive: true })
 
 // Sign-up. The check for robots comes from Cloudflare and is only loaded when someone gets this far.
 const form = document.getElementById("form"), status = form.querySelector(".status"), robots = form.querySelector(".check")

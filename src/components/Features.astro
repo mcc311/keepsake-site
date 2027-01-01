@@ -1,5 +1,5 @@
 ---
-// What it can do: fields of colour on a computer, cards side by side on a phone
+// What it can do: fields of colour on a computer, one after another on a phone
 import Both from "../shared/Both.astro"
 ---
 <section class="band page features"><div class="wrap"><h2><Both zh="功能" en="Features" /></h2><div class="tiles">
@@ -7,7 +7,7 @@ import Both from "../shared/Both.astro"
     <h3><Both zh="並排比較" en="Side by side" /></h3><p><Both zh="放大一張，另一張跟著放大。誰閉眼、哪張沒對到焦，一看就知道。" en="Zoom one photo and the other follows, so closed eyes and missed focus are easy to spot." /></p></div>
   <div class="tile trips"><ul aria-hidden="true"><li><b><Both zh="京都" en="Kyoto" /></b><Both zh="日本・10月12日至16日・312 張" en="Japan · Oct 12–16 · 312 photos" /></li><li><b><Both zh="花蓮" en="Hualien" /></b><Both zh="台灣・8月2日至4日・148 張" en="Taiwan · Aug 2–4 · 148 photos" /></li></ul>
     <h3><Both zh="自動分出每趟旅行" en="Trips, sorted out for you" /></h3><p><Both zh="留影看照片的時間和地點，列出你去過的地方。選一趟，只整理那幾天。" en="Keepsake uses the time and place of your photos to list where you’ve been. Pick a trip and sort only those days." /></p></div>
-  <div class="tile private"><h3><span lang="zh-Hant"><span class="phrase">照片不會離開</span><span class="phrase">你的 iPhone</span></span><span lang="en">Photos stay on your iPhone</span></h3><p><Both zh="分析都在手機上進行。不用註冊，沒有廣告，也不追蹤你。" en="Everything is analyzed on the device. No account, no ads, no tracking." /></p></div>
+  <div class="tile private"><div class="stays" aria-hidden="true"><div>{["me-3", "sea", "beach", "me-1", "snow", "lake", "cat", "tram"].map(name => <img src={`/assets/shots/${name}.svg`} alt="" loading="lazy">)}</div></div><h3><span lang="zh-Hant"><span class="phrase">照片不會離開</span><span class="phrase">你的 iPhone</span></span><span lang="en">Photos stay on your iPhone</span></h3><p><Both zh="分析都在手機上進行。不用註冊，沒有廣告，也不追蹤你。" en="Everything is analyzed on the device. No account, no ads, no tracking." /></p></div>
   <div class="tile quiz"><div class="ask"><div class="pairs" aria-hidden="true"><div class="pair on"><img src="/assets/shots/me-1.svg" alt=""><img src="/assets/shots/me-3.svg" alt=""></div><div class="pair"><img src="/assets/shots/sea.svg" alt=""><img src="/assets/shots/beach.svg" alt=""></div><div class="pair"><img src="/assets/shots/lake.svg" alt=""><img src="/assets/shots/snow.svg" alt=""></div><div class="pair"><img src="/assets/shots/cat.svg" alt=""><img src="/assets/shots/cat.svg" alt="" class=closer></div></div><div class="answers"><button type="button"><Both zh="算同一組" en="Same group" /></button><button type="button"><Both zh="不算" en="Different" /></button></div></div>
     <h3><Both zh="照你的標準分組" en="Grouped your way" /></h3><p><Both zh="覺得分得太鬆或太嚴？回答幾題，留影就照你的習慣重新分。" en="Too loose or too strict? Answer a few questions and Keepsake regroups the way you would." /></p></div>
-</div><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div></div></section>
+</div></div></section>
