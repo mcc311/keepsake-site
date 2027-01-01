@@ -1,6 +1,7 @@
 ---
 import "../styles/style.css"
 import language from "../scripts/language.js?raw"
+import snap from "../shared/snap.js?raw"
 ---
 <!doctype html>
 <html lang="zh-Hant">
@@ -21,6 +22,7 @@ import language from "../scripts/language.js?raw"
 <link rel="icon" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <script is:inline set:html={language} />
+<script is:inline set:html={snap} />
 </head>
 <body>
 <slot />
