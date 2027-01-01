@@ -2,6 +2,8 @@
 import "../styles/style.css"
 import language from "../scripts/language.js?raw"
 import Both from "../shared/Both.astro"
+import Document from "../shared/Document.astro"
+import Dusk from "../components/Dusk.astro"
 import Footer from "../components/Footer.astro"
 import Language from "../components/Language.astro"
 import Logo from "../components/Logo.astro"
@@ -20,12 +22,7 @@ const { title } = Astro.props
 <body class="article">
 <header><nav class="top"><Logo /><a href="/#join"><Both zh="加入測試" en="Join the beta" /></a><Language /></nav></header>
 <main>
-<div lang="zh-Hant">
-<slot name="zh" />
-</div>
-<div lang="en">
-<slot name="en" />
-</div>
+{["zh", "en"].map(async side => <div lang={side === "zh" ? "zh-Hant" : "en"}><Document><Fragment set:html={await Astro.slots.render(side)} /><Fragment slot="picture"><i class="low-sun"></i><Dusk low /></Fragment></Document></div>)}
 </main>
 <Footer />
 </body>

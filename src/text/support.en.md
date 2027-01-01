@@ -1,4 +1,4 @@
-# Keepsake Support
+# Support
 
 For questions, bug reports, or suggestions, email daniel2000890311g@gmail.com and we'll get back to you as soon as we can.
 
