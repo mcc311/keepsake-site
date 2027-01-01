@@ -1,7 +1,7 @@
-"""Draws the example photos in assets/shots/. Run: python3 tools/art.py"""
+"""Draws the example photos in public/assets/shots/. Run: python3 tools/art.py"""
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent.parent / "assets/shots"
+OUT = Path(__file__).resolve().parent.parent / "public/assets/shots"
 SUN = '<circle cx="150" cy="52" r="17" fill="#fa8f4e"/>'
 HILLS = '<path fill="#b9718a" d="M-30 150 52 74l34 34 40-52 104 104v90H-30z"/><path fill="#8a4d72" d="M-30 176 28 118l40 36 62-58 100 84v60H-30z"/>'
 OPEN = '<circle cx="89" cy="121" r="3.4"/><circle cx="111" cy="121" r="3.4"/>'

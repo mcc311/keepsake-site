@@ -1,0 +1,27 @@
+---
+import "../styles/style.css"
+import language from "../scripts/language.js?raw"
+---
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>留影 Keepsake：整理 iPhone 裡相似的照片</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="同一個景拍了好幾張？留影把它們分成一組，你挑出想留的，其他的一次刪掉。所有分析都在 iPhone 上進行。Keepsake groups similar photos so you can keep the best and delete the rest.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="留影 Keepsake">
+<meta property="og:url" content="https://keepsake.mcc311.me/">
+<meta property="og:title" content="留影 Keepsake">
+<meta property="og:description" content="同一個景，只留最好的那幾張。Keep the best of every scene.">
+<meta property="og:image" content="https://keepsake.mcc311.me/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://keepsake.mcc311.me/">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script is:inline set:html={language} />
+</head>
+<body>
+<slot />
+</body>
+</html>

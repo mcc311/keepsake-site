@@ -1,0 +1,20 @@
+---
+// The first page
+import Dusk from "./Dusk.astro"
+import Language from "./Language.astro"
+import Logo from "./Logo.astro"
+import Both from "../shared/Both.astro"
+---
+<header class="hero page">
+  <Dusk />
+  <nav class="top"><Logo /><a href="/support.html"><Both zh="支援" en="Support" /></a><Language /></nav>
+  <div class="main">
+    <div class="copy">
+      <h1><span lang="zh-Hant"><span class="phrase">同一個景，</span><span class="phrase">只留最好的那幾張</span></span><span lang="en">Keep the best of every scene</span></h1>
+      <p><Both zh="留影把相似的照片分成一組。你挑出想留的，其他的一次刪掉。" en="Keepsake groups similar photos together. Pick the ones you want and delete the rest at once." /></p>
+      <a class="button" href="#join"><Both zh="加入測試" en="Join the beta" /></a>
+      <p class="small"><Both zh="免費測試中。iPhone 和 iPad，iOS 17 以上。" en="Free beta for iPhone and iPad, iOS 17 or later." /></p>
+    </div>
+    <div class="prints" aria-hidden="true"><figure class="p1"><img src="/assets/shots/me-1.svg" width="600" height="600" alt=""></figure><figure class="p2"><img src="/assets/shots/me-2.svg" width="600" height="600" alt=""></figure><figure class="p4"><img src="/assets/shots/me-4.svg" width="600" height="600" alt=""></figure><figure class="p5"><img src="/assets/shots/me-5.svg" width="600" height="600" alt=""></figure><figure class="p6"><img src="/assets/shots/me-6.svg" width="600" height="600" alt=""></figure><figure class="p3"><img src="/assets/shots/me-3.svg" width="600" height="600" alt=""><svg class="tick" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M12 20.500l6 6 11-12"/></svg></figure></div>
+  </div>
+</header>

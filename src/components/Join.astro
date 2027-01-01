@@ -1,0 +1,24 @@
+---
+// The last page: the sign-up for the beta
+import Footer from "./Footer.astro"
+import Night from "./Night.astro"
+import Both from "../shared/Both.astro"
+---
+<div class="band page join" id="join">
+  <Night />
+  <section class="wrap">
+    <div class="how"><h2><Both zh="加入測試" en="Join the beta" /></h2><ol><li><Both zh="留下 email，通常幾分鐘內就會收到 Apple 寄的邀請信。" en="Leave your email. An invitation from Apple usually arrives within minutes." /></li><li><Both zh="在 iPhone 上打開信，照著裝好 TestFlight（Apple 的測試 app）。" en="Open it on your iPhone and get TestFlight, Apple’s app for betas." /></li><li><Both zh="安裝留影，挑第一組照片。" en="Install Keepsake and pick your first group." /></li></ol><p class="free"><Both zh="測試期間完全免費，隨時可以退出。" en="Free during the beta. Leave whenever you like." /></p></div>
+    <div class="card">
+      <form id="form">
+        <label>Email<input type="email" name="email" required autocomplete="email" maxlength="254" placeholder="you@example.com"></label>
+        <label><Both zh="怎麼稱呼你（選填）" en="Name (optional)" /><input type="text" name="name" autocomplete="given-name" maxlength="60"></label>
+        <div class="check"></div>
+        <button class="button" type="submit"><Both zh="寄邀請給我" en="Send me an invite" /></button>
+        <p class="status" role="status"></p>
+        <p class="fine"><span lang="zh-Hant">email 只用來寄測試邀請和測試通知，詳見<a href="/privacy.html#beta">隱私權政策</a>。</span><span lang="en">Your email is only used for beta invitations and notices. See the <a href="/privacy.html#beta-signup">privacy policy</a>.</span></p>
+      </form>
+      <div class="done" hidden><svg class="tick" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M12 20.500l6 6 11-12"/></svg><h3><Both zh="邀請寄出了" en="Invitation sent" /></h3><p><Both zh="到信箱找 TestFlight 寄的信，在 iPhone 上打開，按「View in TestFlight」。沒看到的話，等幾分鐘，也找一下垃圾信件匣。" en="Look for an email from TestFlight, open it on your iPhone and tap “View in TestFlight.” If it isn’t there, wait a few minutes and check your spam folder." /></p></div>
+    </div>
+  </section>
+  <Footer />
+</div>
