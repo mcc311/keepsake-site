@@ -39,8 +39,9 @@
     tall = W < 760 || W < H * .9; section.classList.toggle("tall", tall)
     const edge = tall ? 24 : Math.max(W * .06, (W - 1240) / 2)
     const zoom = tall ? Math.min((H * .675 - 80) / 898, W * .84 / 426) : Math.min(H * .88 / 898, W * .4 / 426)
-    const middle = tall ? W / 2 : Math.min(W * .75, edge + 1240 * .78)
-    desk.style.transform = `translate(${middle - 213 * zoom}px,${tall ? H * .325 : (H - 898 * zoom) / 2}px) scale(${zoom})`
+    const middle = tall ? W / 2 : Math.min(W * .75, edge + 1240 * .78), sharp = Math.max(1, zoom)
+    desk.style.transform = `translate(${middle - 213 * zoom}px,${tall ? H * .325 : (H - 898 * zoom) / 2}px) scale(${zoom / sharp})`
+    for (const part of desk.children) part.style.zoom = sharp   // laid out large, never made larger: Safari blurs that
     words.style.fontSize = "100px"
     const widest = Math.max(...steps.map(step => step.querySelector("h3").getBoundingClientRect().width)), room = tall ? W - 48 : middle - 213 * zoom - edge - 40
     size = Math.min(tall ? H * .075 : H * .125, tall ? W * .15 : W * .064, 100 * room / widest)
