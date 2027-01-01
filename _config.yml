@@ -3,4 +3,4 @@ lang: zh-Hant
 defaults:
   - scope: { path: "" }
     values: { layout: default }
-exclude: [README.md]
+exclude: [README.md, tools]
