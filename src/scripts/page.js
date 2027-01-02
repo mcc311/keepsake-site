@@ -1,4 +1,4 @@
-import "../shared/stories.js"
+import "../shared/features.js"
 import "../shared/edges.js"
 
 const still = matchMedia("(prefers-reduced-motion: reduce)").matches
