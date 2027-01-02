@@ -15,7 +15,7 @@ import Both from "../shared/Both.astro"
         <div class="check"></div>
         <button class="button" type="submit"><Both zh="寄邀請給我" en="Send me an invite" /></button>
         <p class="status" role="status"></p>
-        <p class="fine"><span lang="zh-Hant">email 只用來寄測試邀請和測試通知，詳見<a href="/privacy.html#beta">隱私權政策</a>。</span><span lang="en">Your email is only used for beta invitations and notices. See the <a href="/privacy.html#beta-signup">privacy policy</a>.</span></p>
+        <p class="fine"><Both><Fragment slot="zh">email 只用來寄測試邀請和測試通知，詳見<a href="/privacy.html#beta">隱私權政策</a>。</Fragment><Fragment slot="en">Your email is only used for beta invitations and notices. See the <a href="/privacy.html#beta-signup">privacy policy</a>.</Fragment></Both></p>
       </form>
       <div class="done" hidden><svg class="tick" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M12 20.500l6 6 11-12"/></svg><h3><Both zh="邀請寄出了" en="Invitation sent" /></h3><p><Both zh="到信箱找 TestFlight 寄的信，在 iPhone 上打開，按「View in TestFlight」。沒看到的話，等幾分鐘，也找一下垃圾信件匣。" en="Look for an email from TestFlight, open it on your iPhone and tap “View in TestFlight.” If it isn’t there, wait a few minutes and check your spam folder." /></p></div>
     </div>

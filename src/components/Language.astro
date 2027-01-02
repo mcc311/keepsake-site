@@ -1,5 +1,9 @@
 ---
-// The button that changes the language
+// Changes the language: a link on the home page, which has an address for each, and a button on the others
 import Both from "../shared/Both.astro"
+import { home } from "../site.js"
+const here = Astro.locals.lang, other = here === "en" ? "zh-Hant" : "en"
+const Tag = here ? "a" : "button", to = here ? { href: home[other], hreflang: other } : { type: "button" }
 ---
-<button class="language" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M2 10h16M10 2c5 5 5 11 0 16M10 2c-5 5-5 11 0 16"/></svg><Both zh="English" en="中文" /></button>
+<Tag class="language" {...to}><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M2 10h16M10 2c5 5 5 11 0 16M10 2c-5 5-5 11 0 16"/></svg><Both zh="English" en="中文" /></Tag>
+{here && <script is:inline>document.querySelector("a.language").addEventListener("click", event => { try { localStorage.setItem("lang", event.currentTarget.hreflang) } catch {} })</script>}
