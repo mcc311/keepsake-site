@@ -55,10 +55,10 @@ import { scenes } from "../shared/stories.js"
     steps.forEach((step, index) => {
       const word = step.querySelector("h3"), text = step.querySelector("p"), next = starts[index + 1]
       const arrives = index ? ease(t, starts[index] - .12, starts[index] + .1) : 1
-      const leaves = tall ? ease(t, next - .4, next - .12) : ease(t, next - .15, next + .1)   // it makes room, or turns pale
+      const leaves = ease(t, next - .12, next + .05)   // it makes room, or turns pale
       show(word, arrives * (tall ? 1 - leaves : 1)); word.style.transform = `translateY(${(1 - arrives) * .3 - (tall ? leaves * .3 : 0)}em)`
       word.style.color = tall ? "" : `color-mix(in srgb, var(--ink), #e2c1a4 ${leaves * 100}%)`
-      show(text, (index ? ease(t, starts[index], starts[index] + .3) : 1) * (1 - ease(t, next - .35, next - .15)))
+      show(text, (index ? ease(t, starts[index], starts[index] + .3) : 1) * (1 - ease(t, next - .12, next + .05)))
     })
 
     // Every photo flies to its group
